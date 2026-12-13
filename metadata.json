@@ -1,0 +1,6 @@
+{
+  "name": "GovPulse Kenya",
+  "description": "One Nation. 47 Counties. One Intelligent Platform. Enterprise Operations, Public Asset Management, Infrastructure Intelligence and Public Service Delivery.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1147 @@
+GOVPULSE KENYA
+COMPLETE FULL-STACK ENTERPRISE APPLICATION  MASTER BUILD SPECIFICATION
+Product: GOVPULSE KENYA
+Tagline: Intelligence. Accountability. Delivery.
+Vision: One Nation. 47 Counties. One Intelligent Platform.
+Product category: Government Operations, Public Asset Management, Infrastructure Intelligence and Public Service Delivery.
+Target market: National Government institutions, all 47 County Governments, municipalities, state corporations and public agencies.
+Initial demonstration: Nakuru County and a National Government institutional environment.
+Development approach: Full-stack, multi-tenant, API-driven enterprise SaaS architecture.
+________________________________________
+1. PRIMARY DEVELOPMENT DIRECTIVE
+Build GOVPULSE KENYA as a complete, functional, secure and scalable enterprise software application.
+This is not a static website, UI prototype, landing-page-only project or collection of disconnected dashboard screens.
+Build a complete software ecosystem consisting of:
+1.	Public marketing website.
+2.	Secure authentication system.
+3.	Multi-tenant institutional architecture.
+4.	National Government administration environment.
+5.	47 County Government environments.
+6.	Departmental administration.
+7.	Public asset management.
+8.	Infrastructure monitoring.
+9.	Maintenance management.
+10.	Field inspection operations.
+11.	Contractor management.
+12.	Financial and expenditure intelligence.
+13.	Geographic information system.
+14.	Citizen reporting portal.
+15.	Reporting and analytics.
+16.	Notification engine.
+17.	Administrative governance.
+18.	Audit and security monitoring.
+19.	API and integration layer.
+20.	Deployment and operational documentation.
+Every major module must connect to the backend and persistent database.
+All forms, buttons, filters, tables, dashboards, approval workflows and reporting functions must work.
+Do not create fake functionality or buttons that have no action.
+Where external integrations are unavailable, implement a clearly labelled simulation with a defined integration interface.
+Use the capabilities and supported architecture of AppDeploy. Prefer its native backend, authentication, database, storage and deployment capabilities where available. Do not invent unsupported infrastructure or claim that external services are connected.
+2. PRODUCT IDENTITY AND VISUAL EXPERIENCE
+Create a distinctive enterprise visual identity.
+Brand personality
+•	Intelligent.
+•	Authoritative.
+•	Innovative.
+•	Trustworthy.
+•	Professional.
+•	Institutional.
+•	Future-focused.
+Visual direction
+Create a premium obsidian and midnight-navy interface with:
+•	Electric blue accents.
+•	Cyan highlights.
+•	Subtle violet gradients.
+•	Advanced morphism.
+•	Sophisticated glass surfaces.
+•	Layered dashboard cards.
+•	Fine borders.
+•	Restrained shadows.
+•	Beautiful charts.
+•	Subtle motion.
+•	High-quality typography.
+Create a custom GOVPULSE symbol combining:
+•	Connected infrastructure nodes.
+•	A location marker.
+•	A pulse signal.
+•	A digital network.
+Create both dark and light themes.
+The design must support desktop, laptop, tablet and mobile devices.
+Use a consistent component library for:
+•	Navigation.
+•	Sidebars.
+•	Headers.
+•	Cards.
+•	Tables.
+•	Charts.
+•	Modals.
+•	Forms.
+•	Alerts.
+•	Badges.
+•	Buttons.
+•	Dropdowns.
+•	Search.
+•	Pagination.
+The application should feel like a sophisticated government enterprise operating system.
+3. PUBLIC WEBSITE
+Create a complete public-facing website.
+Navigation
+•	Home.
+•	About.
+•	Platform.
+•	Solutions.
+•	Security.
+•	Institutions.
+•	Contact.
+•	Sign In.
+Homepage hero
+Headline:
+"Intelligence Behind Every Public Asset."
+Supporting statement:
+"Connecting institutions, infrastructure and public service operations through intelligent digital technology."
+Primary CTA: Explore the Platform.
+Secondary CTA: Request an Institutional Demonstration.
+Homepage sections
+1.	Hero with animated infrastructure network visualization.
+2.	GOVPULSE introduction.
+3.	National Government solution.
+4.	County Government solution.
+5.	Public asset intelligence.
+6.	Maintenance management.
+7.	Field operations.
+8.	Contractor management.
+9.	Financial intelligence.
+10.	Geographic intelligence.
+11.	Citizen engagement.
+12.	Security and governance.
+13.	Institutional deployment.
+14.	FAQs.
+15.	Contact and demonstration form.
+16.	Footer.
+Additional public pages
+•	About GOVPULSE.
+•	Platform overview.
+•	National Government solutions.
+•	County Government solutions.
+•	Asset management.
+•	Maintenance operations.
+•	Security and data protection.
+•	Contact.
+•	Privacy policy.
+•	Terms of service.
+Include a permanent disclaimer:
+"GOVPULSE KENYA is an independently proposed technology platform. It is not an official Government of Kenya website, agency or endorsed system."
+Create a working institutional demonstration request form. Store submissions securely and provide an administrative lead-management view.
+4. SYSTEM ARCHITECTURE
+Build one platform supporting multiple institutions.
+Use a multi-tenant architecture with logical separation between:
+A. National Government institutions.
+B. County Governments.
+C. State corporations and public agencies.
+D. Municipal and institutional deployments.
+Each institution must have its own configurable operational environment.
+National architecture
+Create a National Administration environment that supports participating ministries, departments and agencies.
+National users should be able to access:
+•	Authorized national institutional records.
+•	Aggregated county information where sharing is approved.
+•	National infrastructure intelligence.
+•	National operational reports.
+•	Cross-institution analytics.
+•	National asset monitoring.
+•	Institutional performance information.
+County architecture
+Create 47 separately configurable county environments.
+Every county must have:
+•	A county administrator.
+•	Its own institutional configuration.
+•	Departments.
+•	Users.
+•	Asset register.
+•	Maintenance requests.
+•	Work orders.
+•	Contractor records.
+•	Inspections.
+•	Financial reports.
+•	Audit logs.
+•	Approval workflows.
+County registry
+Initialize the complete 47-county registry using the official county names and county codes.
+The registry must include:
+Mombasa, Kwale, Kilifi, Tana River, Lamu, Taita Taveta, Garissa, Wajir, Mandera, Marsabit, Isiolo, Meru, Tharaka Nithi, Embu, Kitui, Machakos, Makueni, Nyandarua, Nyeri, Kirinyaga, Murang'a, Kiambu, Turkana, West Pokot, Samburu, Trans Nzoia, Uasin Gishu, Elgeyo Marakwet, Nandi, Baringo, Laikipia, Nakuru, Narok, Kajiado, Kericho, Bomet, Kakamega, Vihiga, Bungoma, Busia, Siaya, Kisumu, Homa Bay, Migori, Kisii, Nyamira and Nairobi City.
+Do not hardcode Nakuru as the only available county.
+Tenant isolation
+Implement:
+•	Tenant identifiers.
+•	Institution identifiers.
+•	County identifiers where applicable.
+•	Department identifiers.
+•	Role permissions.
+•	Server-side tenant validation.
+•	Tenant-aware queries.
+•	Secure attachment access.
+•	Cross-tenant authorization checks.
+•	Auditable data-sharing permissions.
+A user must never access another institution's records simply by changing a URL, identifier or API request.
+National aggregation must not automatically grant unrestricted access to county-level records.
+Platform operators must not automatically receive access to confidential institutional information.
+5. AUTHENTICATION AND IDENTITY MANAGEMENT
+Implement a complete authentication system.
+Features:
+•	User registration through authorized invitation.
+•	Login.
+•	Logout.
+•	Password recovery.
+•	Password reset.
+•	Email verification where supported.
+•	Session management.
+•	Session expiration.
+•	Account activation.
+•	Account suspension.
+•	Secure password storage.
+•	Optional multi-factor authentication where supported.
+User roles
+1.	Platform Super Administrator.
+2.	National System Administrator.
+3.	National Institutional Administrator.
+4.	National Executive Viewer.
+5.	County Administrator.
+6.	County Operations Manager.
+7.	Department Head.
+8.	Asset Manager.
+9.	Finance Officer.
+10.	Procurement/Contract Management Officer.
+11.	Field Inspector.
+12.	Maintenance Technician.
+13.	Contractor.
+14.	Internal Auditor.
+15.	External Auditor with approved restricted access.
+16.	Citizen.
+Permissions
+Implement granular permission management.
+Permission categories:
+•	View.
+•	Create.
+•	Edit.
+•	Delete or archive.
+•	Approve.
+•	Reject.
+•	Export.
+•	Assign.
+•	Manage users.
+•	Manage settings.
+•	View financial records.
+•	Access reports.
+•	Access audit history.
+Enforce authorization on the backend for every protected operation.
+Implement institution and department scopes in addition to role-based access.
+6. NATIONAL GOVERNMENT COMMAND CENTRE
+Create a dedicated National Operations Dashboard.
+Executive metrics
+•	Participating institutions.
+•	Participating counties.
+•	Registered assets.
+•	Active infrastructure records.
+•	Open maintenance cases.
+•	Overdue work orders.
+•	Completed inspections.
+•	Verified maintenance activities.
+•	Aggregated expenditure records.
+•	Operational alerts.
+All metrics must be calculated from authorized stored records.
+Dashboard visualizations
+•	National infrastructure overview.
+•	County participation.
+•	Asset condition distribution.
+•	Maintenance performance.
+•	Departmental activity.
+•	Operational trends.
+•	Geographic asset distribution.
+•	Pending institutional reports.
+•	Critical alerts.
+•	Recent administrative activity.
+National capabilities
+•	Manage participating institutions.
+•	Manage national departments.
+•	View approved aggregated county information.
+•	Generate national reports.
+•	Configure national reporting periods.
+•	Monitor data quality.
+•	Review approved information-sharing arrangements.
+•	Review system integration status.
+•	Monitor technical system health.
+Do not create unrestricted national access to confidential county information.
+7. COUNTY GOVERNMENT COMMAND CENTRE
+Create a separate county dashboard for every participating county.
+County dashboard
+Display:
+•	Total registered assets.
+•	Operational assets.
+•	Assets requiring maintenance.
+•	Critical asset incidents.
+•	Open work orders.
+•	Completed maintenance.
+•	Overdue inspections.
+•	Active contractors.
+•	Department performance.
+•	Approved maintenance budgets.
+•	Recorded expenditure.
+County navigation
+•	Overview.
+•	Assets.
+•	Maintenance.
+•	Inspections.
+•	Work Orders.
+•	Contractors.
+•	Financial Intelligence.
+•	Maps.
+•	Citizen Reports.
+•	Departments.
+•	Reports.
+•	Notifications.
+•	Administration.
+Provide county-specific filters and search.
+Create a configurable departmental structure instead of assuming every county has identical departments.
+8. PUBLIC ASSET MANAGEMENT ENGINE
+Build a full asset lifecycle management system.
+Asset categories
+•	Roads.
+•	Bridges.
+•	Hospitals.
+•	Health centres.
+•	Schools.
+•	Public buildings.
+•	Water infrastructure.
+•	Sewerage infrastructure.
+•	Drainage.
+•	Streetlights.
+•	Public vehicles.
+•	Electrical infrastructure.
+•	Public sanitation.
+•	Agricultural infrastructure.
+•	Other public facilities.
+Asset registration
+Each asset must contain:
+•	Unique asset reference.
+•	Asset name.
+•	Asset category.
+•	Description.
+•	Institution.
+•	County.
+•	Department.
+•	Subcounty.
+•	Ward where applicable.
+•	Physical location.
+•	GPS coordinates where available.
+•	Acquisition date.
+•	Commissioning date.
+•	Estimated asset value.
+•	Current condition.
+•	Operational status.
+•	Responsible officer.
+•	Supporting photographs.
+•	Documents.
+•	Inspection history.
+•	Maintenance history.
+Asset operations
+Implement:
+•	Create.
+•	Read.
+•	Update.
+•	Archive.
+•	Search.
+•	Filter.
+•	Sort.
+•	Paginate.
+•	Bulk import.
+•	Bulk export.
+•	Asset detail view.
+•	Asset lifecycle history.
+•	Condition updates.
+•	Ownership and responsibility changes.
+Prevent accidental deletion of records that must be retained for audit purposes.
+9. MAINTENANCE MANAGEMENT ENGINE
+Build a complete maintenance workflow.
+Workflow:
+Issue reported → Inspection → Verification → Work order creation → Assignment → Approval → Execution → Verification → Closure.
+Maintenance request fields
+•	Request ID.
+•	Asset ID.
+•	Description.
+•	Category.
+•	Severity.
+•	Date reported.
+•	Reporting officer.
+•	Institution.
+•	Department.
+•	Location.
+•	Evidence photographs.
+•	Assigned team.
+•	Estimated cost.
+•	Approval status.
+•	Completion deadline.
+•	Actual completion date.
+•	Verification status.
+Severity
+•	Critical.
+•	High.
+•	Medium.
+•	Low.
+Maintenance features
+•	Maintenance scheduling.
+•	Preventive maintenance.
+•	Corrective maintenance.
+•	Emergency maintenance.
+•	Work order creation.
+•	Work order assignment.
+•	Work order tracking.
+•	Deadline management.
+•	Escalation.
+•	Maintenance history.
+•	Repeat-failure tracking.
+•	Resolution time analytics.
+Build configurable maintenance approval workflows.
+10. FIELD OPERATIONS AND INSPECTION
+Create a mobile-first field operations interface.
+Field officers must be able to:
+•	View assignments.
+•	View asset details.
+•	Start inspections.
+•	Submit findings.
+•	Record condition.
+•	Upload evidence.
+•	Capture GPS coordinates with permission.
+•	Add notes.
+•	Submit reports.
+•	Track submission status.
+•	View previous inspections.
+Inspection evidence
+Store:
+•	Photograph.
+•	Uploaded document.
+•	Timestamp.
+•	User ID.
+•	Asset ID.
+•	Inspection reference.
+•	GPS information when available.
+•	Inspection notes.
+Implement offline-ready data capture where supported.
+Synchronize pending submissions safely when connectivity returns.
+Prevent duplicate records and show synchronization errors clearly.
+Never present manually entered coordinates as independently verified location evidence.
+11. CONTRACTOR AND SERVICE PROVIDER MANAGEMENT
+Build a contractor management environment.
+Contractor profile
+•	Company name.
+•	Registration details.
+•	Authorized contacts.
+•	Institution association.
+•	Service categories.
+•	Uploaded documentation.
+•	Contract records.
+•	Assigned work orders.
+•	Performance history.
+Contractor management
+•	Register contractors.
+•	Review submitted profiles.
+•	Assign approved work orders.
+•	Track progress.
+•	Record completion evidence.
+•	Review submissions.
+•	Approve or reject work.
+•	Record reasons for rejection.
+•	Maintain performance history.
+Performance analytics
+•	On-time completion rate.
+•	Completed work orders.
+•	Average resolution time.
+•	Reopened work orders.
+•	Verified completion rate.
+•	Outstanding assignments.
+Keep contractor registration separate from public procurement processes.
+Do not automatically award contracts, certify procurement compliance or label companies fraudulent.
+12. FINANCIAL AND EXPENDITURE INTELLIGENCE
+Build an operational financial monitoring module.
+Track
+•	Approved maintenance budgets.
+•	Department allocations.
+•	Estimated work order costs.
+•	Approved costs.
+•	Recorded expenditure.
+•	Outstanding payment records.
+•	Asset maintenance costs.
+•	Budget utilization.
+•	Financial reporting periods.
+Financial dashboard
+Display:
+•	Budget versus recorded expenditure.
+•	Expenditure by department.
+•	Expenditure by asset category.
+•	Maintenance cost trends.
+•	Outstanding financial records.
+•	Cost per asset.
+•	Budget utilization.
+Provide approval history and report export.
+Important: This module is an operational reporting and monitoring tool. It is not IFMIS, an official government accounting system, procurement authority or payment gateway.
+Do not claim financial transactions have been verified by government financial systems without authorized integration.
+13. GEOSPATIAL INTELLIGENCE AND MAPS
+Create an interactive geographic intelligence system.
+Use a supported mapping provider through configurable API integration.
+Display:
+•	Public asset locations.
+•	Infrastructure distribution.
+•	Maintenance requests.
+•	Active work orders.
+•	Inspection locations.
+•	Critical incidents.
+•	Department activity.
+Filters:
+•	National.
+•	County.
+•	Subcounty.
+•	Ward.
+•	Department.
+•	Asset category.
+•	Asset condition.
+•	Maintenance status.
+Provide:
+•	Interactive map markers.
+•	Asset information popups.
+•	Location search.
+•	Map clustering.
+•	Geographic summaries.
+•	Layer controls.
+Only display real geographic data when available. Clearly label sample and simulated coordinates.
+14. CITIZEN REPORTING PORTAL
+Create a separate public-facing citizen reporting experience.
+Citizens must be able to report issues involving public infrastructure.
+Examples:
+•	Damaged roads.
+•	Broken streetlights.
+•	Blocked drainage.
+•	Water infrastructure problems.
+•	Damaged public facilities.
+•	Public sanitation concerns.
+Submission workflow
+Report submitted → Reference generated → Institutional review → Assignment → Investigation → Resolution → Closure.
+Citizen features
+•	Submit report.
+•	Upload photographs.
+•	Select issue category.
+•	Select location.
+•	Provide description.
+•	Receive reference number.
+•	Check report progress.
+•	Receive status updates.
+Provide spam prevention, rate limiting and abuse reporting.
+Protect personal information.
+Never expose confidential citizen details or internal records through public reference lookups.
+15. REPORTING AND ANALYTICS ENGINE
+Build a complete reporting system.
+Reports
+1.	National asset register.
+2.	County asset register.
+3.	Asset condition.
+4.	Asset lifecycle.
+5.	Maintenance performance.
+6.	Outstanding work orders.
+7.	Inspection history.
+8.	Contractor performance.
+9.	Department performance.
+10.	Maintenance expenditure.
+11.	Budget utilization.
+12.	Citizen reports.
+13.	Operational activity.
+14.	Data quality.
+15.	Audit activity.
+Reporting functions
+•	Date-range selection.
+•	Institution filtering.
+•	County filtering.
+•	Department filtering.
+•	Category filtering.
+•	Report preview.
+•	PDF export.
+•	CSV export.
+•	Excel export where supported.
+•	Report history.
+•	Download permissions.
+Reports must indicate:
+•	Data source.
+•	Reporting period.
+•	Generation date.
+•	Institution.
+•	Filters applied.
+•	Data completeness.
+•	Whether the data is demonstration or verified institutional data.
+16. NATIONAL AND COUNTY ANALYTICS
+Build configurable cross-institution analytics.
+Compare:
+•	Asset condition.
+•	Maintenance performance.
+•	Work order completion.
+•	Inspection coverage.
+•	Expenditure trends.
+•	Infrastructure categories.
+•	Department operations.
+Only compare records with consistent definitions and sufficiently complete data.
+Avoid misleading rankings.
+Display missing-data warnings and reporting coverage.
+The national dashboard should support approved aggregated reporting without exposing restricted institutional details.
+17. NOTIFICATION ENGINE
+Build an internal notification system.
+Events:
+•	New maintenance request.
+•	Critical incident.
+•	New inspection.
+•	Work order assignment.
+•	Approval request.
+•	Approval decision.
+•	Deadline approaching.
+•	Overdue work.
+•	Contractor submission.
+•	Verification result.
+•	Report availability.
+•	Security event.
+Features:
+•	Notification centre.
+•	Read/unread status.
+•	Priority.
+•	Notification history.
+•	User preferences.
+•	Email notifications where supported.
+•	Configurable SMS integration.
+Do not hardcode API credentials.
+18. ADMINISTRATION AND GOVERNANCE
+Build a comprehensive administration console.
+Platform administration
+•	Institution management.
+•	County registry.
+•	User management.
+•	Role management.
+•	Permission management.
+•	Tenant configuration.
+•	Platform settings.
+•	Integration management.
+•	Technical health monitoring.
+•	Audit monitoring.
+Institutional administration
+•	Department management.
+•	Staff management.
+•	Asset categories.
+•	Maintenance categories.
+•	Approval workflows.
+•	Reporting configuration.
+•	Notification preferences.
+•	Institutional settings.
+Audit system
+Record:
+•	User.
+•	Institution.
+•	Tenant.
+•	Action.
+•	Timestamp.
+•	Affected record.
+•	Previous value where appropriate.
+•	New value.
+•	IP or session metadata where lawfully collected.
+•	Approval reference.
+Make audit events append-only through the application's supported backend architecture. Protect audit access and prevent ordinary administrators from silently rewriting audit history.
+19. DATABASE ARCHITECTURE
+Build a normalized relational database.
+Core entities:
+Identity and tenancy
+•	users
+•	user_profiles
+•	roles
+•	permissions
+•	user_roles
+•	institutions
+•	tenants
+•	counties
+•	departments
+•	institutional_memberships
+•	data_sharing_grants
+Assets
+•	assets
+•	asset_categories
+•	asset_documents
+•	asset_photos
+•	asset_status_history
+•	asset_inspections
+Maintenance
+•	maintenance_requests
+•	work_orders
+•	maintenance_schedules
+•	work_order_assignments
+•	work_order_updates
+•	work_order_verifications
+•	approval_workflows
+•	approval_steps
+•	approval_records
+Contractors
+•	contractors
+•	contractor_contacts
+•	contracts
+•	contractor_assignments
+•	contractor_performance
+Finance
+•	budgets
+•	budget_allocations
+•	expenditure_records
+•	cost_estimates
+•	financial_approvals
+Citizens
+•	citizen_reports
+•	citizen_report_updates
+•	citizen_reference_tokens
+System
+•	notifications
+•	attachments
+•	audit_logs
+•	reports
+•	report_jobs
+•	integration_connections
+•	integration_logs
+•	system_settings
+•	demonstration_data_flags
+Database requirements
+•	Primary keys.
+•	Foreign keys.
+•	Unique constraints.
+•	Indexes.
+•	Referential integrity.
+•	Tenant-aware access policies.
+•	Timestamps.
+•	Soft deletion where appropriate.
+•	Data validation.
+•	Pagination.
+•	Search optimization.
+All institution-owned records must have enforceable tenant ownership.
+Use transactions for operations that modify multiple related records.
+20. BACKEND AND API ENGINE
+Implement a structured backend using AppDeploy-supported backend capabilities.
+Create a documented REST-style API or the platform's equivalent supported API architecture.
+Organize endpoints into logical groups:
+Authentication
+•	Login.
+•	Logout.
+•	Profile.
+•	Password recovery.
+•	Session validation.
+Institutions
+•	Institution registration.
+•	Institution retrieval.
+•	Institution updates.
+•	Department management.
+Counties
+•	County registry.
+•	County details.
+•	County configuration.
+Assets
+•	Asset creation.
+•	Asset retrieval.
+•	Asset updates.
+•	Asset archiving.
+•	Asset search.
+•	Asset export.
+Maintenance
+•	Request creation.
+•	Request assignment.
+•	Work order generation.
+•	Work order updates.
+•	Work verification.
+•	Work order closure.
+Inspections
+•	Inspection creation.
+•	Evidence upload.
+•	Inspection submission.
+•	Inspection verification.
+Contractors
+•	Contractor registration.
+•	Assignment.
+•	Progress submission.
+•	Performance records.
+Financial
+•	Budget records.
+•	Expenditure records.
+•	Cost reports.
+•	Approval history.
+Citizen services
+•	Public report submission.
+•	Reference lookup.
+•	Status updates.
+Analytics
+•	National dashboard.
+•	County dashboard.
+•	Department metrics.
+•	Maintenance trends.
+•	Financial summaries.
+Administration
+•	User management.
+•	Role management.
+•	Permissions.
+•	Audit logs.
+•	System configuration.
+Every protected endpoint must validate:
+1.	Authentication.
+2.	User permissions.
+3.	Tenant membership.
+4.	Institution scope.
+5.	Record ownership.
+6.	Request validation.
+Implement structured error responses, request validation, rate limiting and safe pagination.
+Use server-side filtering for sensitive datasets.
+21. FILE STORAGE AND DOCUMENT MANAGEMENT
+Implement secure file storage.
+Supported file types should include appropriate:
+•	JPEG.
+•	PNG.
+•	PDF.
+•	CSV.
+•	XLSX.
+Apply file-size limits, file-type verification and safe naming.
+Features:
+•	Asset photographs.
+•	Inspection evidence.
+•	Contractor documents.
+•	Maintenance attachments.
+•	Citizen evidence.
+•	Generated reports.
+Use private storage by default.
+Use time-limited authorized access to sensitive documents where supported.
+Prevent unauthorized direct file access.
+22. SECURITY, PRIVACY AND COMPLIANCE
+Design the system with Kenyan public-sector requirements in mind.
+Consider:
+•	Kenya Data Protection Act, 2019.
+•	Applicable ODPC requirements.
+•	Public-sector cybersecurity requirements.
+•	Government ICT architecture requirements.
+•	Government interoperability requirements.
+•	Public procurement requirements.
+•	Accessibility standards.
+•	Records management obligations.
+•	Applicable data hosting and residency requirements.
+Implement:
+•	HTTPS.
+•	Secure password handling.
+•	Encryption at rest where supported.
+•	Encryption in transit.
+•	Server-side authorization.
+•	Multi-factor authentication where supported.
+•	Session controls.
+•	Input validation.
+•	Output encoding.
+•	Rate limiting.
+•	Secure file uploads.
+•	Audit logs.
+•	Backup procedures.
+•	Recovery planning.
+•	Security monitoring.
+•	Incident response procedures.
+Apply privacy by design and data minimization.
+Do not collect sensitive citizen information unnecessarily.
+Create a security documentation section.
+Do not claim government certification, legal compliance, accreditation or approval without an independent verification process.
+23. INTEGRATION ARCHITECTURE
+Build an integration-ready architecture.
+Potential future integrations, subject to written authorization, technical access and applicable approvals:
+•	IFMIS.
+•	eCitizen.
+•	Government financial systems.
+•	Government procurement systems.
+•	Government identity and authentication services.
+•	Government interoperability infrastructure.
+•	GIS systems.
+•	Email services.
+•	SMS gateways.
+•	Approved payment systems.
+•	Other institutional information systems.
+Create:
+•	Integration configuration.
+•	API connection records.
+•	Credential management.
+•	Integration logs.
+•	Error handling.
+•	Retry policies.
+•	Data synchronization status.
+•	Webhook support where available.
+•	API documentation.
+Do not scrape, bypass or access protected government systems.
+Do not simulate a successful official integration as though it were real.
+24. TECHNICAL FRONTEND REQUIREMENTS
+Build the frontend using a modern framework supported by AppDeploy.
+Use reusable components and a maintainable project structure.
+Recommended structure:
+src/
+components/
+layouts/
+pages/
+modules/
+authentication/
+national/
+counties/
+institutions/
+assets/
+maintenance/
+inspections/
+contractors/
+finance/
+maps/
+citizens/
+analytics/
+administration/
+hooks/
+services/
+api/
+utils/
+styles/
+types/
+Implement:
+•	Responsive navigation.
+•	Protected routes.
+•	Role-aware interfaces.
+•	Search.
+•	Sorting.
+•	Pagination.
+•	Form validation.
+•	Data tables.
+•	Charts.
+•	Loading states.
+•	Empty states.
+•	Error boundaries.
+•	Confirmation dialogs.
+•	Toast notifications.
+Keep business logic outside presentation components.
+25. SYSTEM PERFORMANCE AND RELIABILITY
+Optimize for institutional use.
+Requirements:
+•	Efficient database queries.
+•	Server-side pagination.
+•	Indexed filtering.
+•	Lazy loading.
+•	Image optimization.
+•	Caching where appropriate.
+•	Request validation.
+•	Error logging.
+•	Graceful failure handling.
+•	Reliable file uploads.
+•	Database backups.
+•	Recovery documentation.
+Design for increasing numbers of institutions, assets and users.
+Do not claim a specific user capacity until it has been tested under realistic load.
+26. DEMONSTRATION DATA AND TEST ENVIRONMENT
+Create a separate demonstration environment.
+Seed it with fictional sample records for:
+•	National Government institutions.
+•	Nakuru County.
+•	Nairobi City County.
+•	Kisumu County.
+Create sample:
+•	Institutions.
+•	Departments.
+•	Assets.
+•	Inspections.
+•	Maintenance requests.
+•	Work orders.
+•	Contractors.
+•	Expenditure records.
+•	Citizen reports.
+•	Notifications.
+Clearly label all sample data:
+DEMONSTRATION DATA — NOT OFFICIAL GOVERNMENT RECORDS.
+Provide demonstration accounts for each role using a secure demo login or seeded test identities.
+Do not publish default administrative credentials in production.
+Create a reset-demo-data function restricted to authorized demo administrators.
+27. END-TO-END FUNCTIONAL WORKFLOWS
+Implement and test these complete journeys.
+Workflow A: Asset management
+Administrator logs in → Registers asset → Assigns department → Adds location → Saves asset → Asset appears in dashboard → Asset history is updated.
+Workflow B: Inspection
+Field officer logs in → Views assignment → Inspects asset → Uploads photographs → Records condition → Submits report → Manager reviews report.
+Workflow C: Maintenance
+Officer reports issue → Manager reviews → Inspection verifies issue → Work order is created → Contractor or technician is assigned → Work progresses → Evidence is submitted → Authorized officer verifies → Work is closed.
+Workflow D: Financial monitoring
+Finance officer records approved budget → Cost estimate is submitted → Approval is recorded → Expenditure is entered → Dashboard updates → Financial report is generated.
+Workflow E: Citizen reporting
+Citizen submits infrastructure issue → Receives reference → Institutional officer reviews → Case is assigned → Progress is updated → Citizen checks status → Case is closed.
+Workflow F: National oversight
+National authorized user logs in → Selects national dashboard → Views participating institutions → Opens approved aggregated county data → Generates national report.
+Workflow G: Tenant security
+County A administrator attempts to access County B's private records → Backend denies access → Security event is logged.
+Test every workflow using real application persistence.
+28. TESTING AND QUALITY ASSURANCE
+Create a testing strategy.
+Unit tests
+•	Business logic.
+•	Validation.
+•	Calculations.
+•	Permission functions.
+•	Data transformation.
+Integration tests
+•	Authentication.
+•	Database operations.
+•	File uploads.
+•	APIs.
+•	Approval workflows.
+•	Notifications.
+Security tests
+•	Tenant isolation.
+•	Unauthorized API requests.
+•	Role escalation attempts.
+•	Direct object reference attacks.
+•	Invalid file uploads.
+•	Session expiration.
+•	Input injection.
+End-to-end tests
+Test all seven complete workflows.
+Responsive tests
+•	Desktop.
+•	Laptop.
+•	Tablet.
+•	Mobile.
+Fix critical and high-severity issues before marking the application ready for a demonstration.
+29. DEPLOYMENT AND DEVOPS
+Prepare the application for controlled deployment.
+Implement:
+•	Development environment.
+•	Staging environment.
+•	Production environment.
+•	Environment-specific configuration.
+•	Secure secret management.
+•	Database migration strategy.
+•	Database backup strategy.
+•	Error monitoring.
+•	Deployment documentation.
+•	Version control.
+•	Release notes.
+•	Rollback plan.
+Never place private API keys or passwords inside frontend code.
+Provide an implementation and maintenance guide.
+30. BUSINESS AND COMMERCIAL READINESS
+Create a product presentation environment.
+Include:
+•	Product overview.
+•	Feature catalogue.
+•	Institutional use cases.
+•	Technical architecture overview.
+•	Security overview.
+•	Implementation methodology.
+•	Pilot proposal.
+•	Demonstration request form.
+•	Contact information.
+•	Deployment options.
+Create a configurable commercial model supporting:
+•	Institutional licensing.
+•	County-level deployment.
+•	National institutional deployment.
+•	Implementation and onboarding services.
+•	Training.
+•	Maintenance.
+•	Technical support.
+•	Approved custom integrations.
+Do not invent existing government contracts, customers, endorsements, procurement awards or testimonials.
+31. BUILD SEQUENCE
+Do not attempt to implement all modules as disconnected pages in one rushed operation.
+Build in this order:
+PHASE 1 — FOUNDATION
+•	Project setup.
+•	Design system.
+•	Database.
+•	Authentication.
+•	Multi-tenant architecture.
+•	Roles and permissions.
+•	County registry.
+PHASE 2 — CORE EXPERIENCE
+•	Public website.
+•	National dashboard.
+•	County dashboard.
+•	Institutional administration.
+•	Navigation.
+PHASE 3 — ASSET INTELLIGENCE
+•	Asset registry.
+•	Asset lifecycle.
+•	Asset history.
+•	Document storage.
+•	Search and filtering.
+PHASE 4 — OPERATIONS
+•	Maintenance requests.
+•	Work orders.
+•	Inspections.
+•	Field operations.
+•	Approvals.
+PHASE 5 — SERVICE PROVIDERS
+•	Contractor registration.
+•	Assignments.
+•	Work submissions.
+•	Performance.
+PHASE 6 — FINANCIAL INTELLIGENCE
+•	Budgets.
+•	Expenditure records.
+•	Cost tracking.
+•	Financial reports.
+PHASE 7 — NATIONAL INTELLIGENCE
+•	Maps.
+•	Cross-institution analytics.
+•	Aggregated reporting.
+•	Data-sharing controls.
+PHASE 8 — CITIZEN EXPERIENCE
+•	Public reporting.
+•	Reference tracking.
+•	Status updates.
+PHASE 9 — ENTERPRISE GOVERNANCE
+•	Audit.
+•	Notifications.
+•	Security.
+•	Integrations.
+•	Data quality.
+PHASE 10 — LAUNCH READINESS
+•	End-to-end testing.
+•	Performance testing.
+•	Security review.
+•	Documentation.
+•	Demo preparation.
+•	Deployment.
+After each phase:
+1.	Verify database persistence.
+2.	Test all forms.
+3.	Test all buttons.
+4.	Test user permissions.
+5.	Test tenant isolation.
+6.	Test responsive layouts.
+7.	Fix all critical errors.
+8.	Document completed features.
+9.	Proceed only after the phase passes its acceptance criteria.
+32. FINAL ACCEPTANCE CRITERIA
+The product is ready for institutional demonstration only when:
+•	The public website works.
+•	Authentication works.
+•	The database persists records.
+•	National and county environments work.
+•	All 47 counties are configured.
+•	Institutional separation is enforced.
+•	Role-based permissions work.
+•	Assets can be registered and managed.
+•	Inspections can be submitted.
+•	Maintenance workflows operate end to end.
+•	Contractors can submit progress.
+•	Financial records can be tracked.
+•	Reports can be generated.
+•	Maps display available location records.
+•	Citizen reports can be submitted and tracked.
+•	Notifications work where configured.
+•	Audit records are generated.
+•	Unauthorized access is rejected.
+•	Demo data is clearly labelled.
+•	Critical application errors are resolved.
+•	Deployment and backup procedures are documented.
+Do not mark an incomplete module as production-ready.
+Where a feature is not implemented, display its status honestly as planned, simulated or unavailable.
+FINAL PRODUCT VISION
+Build GOVPULSE KENYA as a serious, independently developed government technology platform with the architecture and capabilities to serve national institutions and all 47 County Governments.
+The initial milestone is a fully functional demonstration involving a National Government institutional environment and Nakuru County.
+The long-term objective is to develop an interoperable, secure, scalable platform that authorized public institutions can evaluate, pilot, and potentially procure through applicable Kenyan procurement processes.
+Prioritize functional depth, institutional trust, security, data integrity, usability and commercial sustainability over superficial visual effects.
+MAKE GOVPULSE FEEL LIKE A WORLD-CLASS ENTERPRISE TECHNOLOGY PRODUCT.
+
